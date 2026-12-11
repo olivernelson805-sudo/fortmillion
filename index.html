@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fortmillion</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦙</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b0a3d;--pur:#4a1fa0;--blu:#1e90ff;--sky:#8fe0ff;--yel:#ffe14a;--pnk:#ff4fa3;--ok:#3ddc84;--bad:#ff4d4d}
+*{box-sizing:border-box;margin:0}
+body{font-family:Nunito,system-ui,sans-serif;font-weight:600;color:#fff;min-height:100vh;background:linear-gradient(160deg,#1b0a3d,#4a1fa0 50%,#1e6fd9);background-size:200% 200%;animation:bg 18s ease infinite;overflow-x:hidden}
+@keyframes bg{50%{background-position:100% 100%}}
+body::before{content:"";position:fixed;inset:0;background:repeating-linear-gradient(115deg,transparent 0 50px,rgba(255,255,255,.04) 50px 100px);pointer-events:none}
+.f{position:fixed;font-size:2.4rem;opacity:.18;animation:fl 14s linear infinite;pointer-events:none}
+@keyframes fl{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+h1,h2,h3,.d{font-family:"Lilita One",sans-serif;font-weight:400}
+#app{position:relative;max-width:1040px;margin:0 auto;padding:14px 14px 50px}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.logo{font-family:"Lilita One";font-size:1.9rem;transform:skew(-6deg);text-shadow:0 3px 0 var(--pnk);margin-right:auto;cursor:pointer}
+.logo b{color:var(--yel);font-weight:400}
+.nb{font:inherit;font-weight:800;color:#fff;background:rgba(0,0,0,.35);border:0;border-radius:6px;padding:8px 14px;cursor:pointer;transform:skew(-6deg)}
+.nb:hover,.nb.on{background:var(--yel);color:#2a1a00}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.card{background:rgba(15,5,40,.6);border:3px solid var(--blu);border-radius:10px;padding:16px;backdrop-filter:blur(4px)}
+.card.y{border-color:var(--yel)}
+.grid{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+.prof{display:flex;gap:14px;align-items:center}
+.av{font-size:2.6rem;background:linear-gradient(#6b3fe0,#3a1a8a);border:3px solid var(--yel);border-radius:10px;width:70px;height:70px;display:grid;place-items:center;flex:none}
+.xp{height:14px;background:rgba(0,0,0,.5);border-radius:8px;overflow:hidden;margin:6px 0}
+.xp i{display:block;height:100%;background:linear-gradient(90deg,var(--yel),var(--pnk))}
+.btn{font-family:"Lilita One";font-size:1.25rem;border:0;border-radius:6px;padding:11px 26px;cursor:pointer;color:#2a1a00;background:var(--yel);box-shadow:0 5px 0 #c9a800;transform:skew(-6deg)}
+.btn:active{transform:skew(-6deg) translateY(4px);box-shadow:0 1px 0 #c9a800}
+.btn.b{background:var(--sky);box-shadow:0 5px 0 #4aa8cf}
+.btn.s{font-size:1rem;padding:7px 16px}
+.play{display:block;width:100%;font-size:2.6rem;padding:20px;margin:14px 0;animation:pu 1.6s ease-in-out infinite}
+@keyframes pu{50%{transform:skew(-6deg) scale(1.03)}}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.mode{font:inherit;text-align:left;color:#fff;background:linear-gradient(180deg,#2f8fe8,#1d4fb0);border:0;border-radius:8px;padding:12px;cursor:pointer;transition:transform .12s}
+.mode:hover{transform:translateY(-4px);background:linear-gradient(180deg,#55b6ff,#2a6ede)}
+.mode.vr{grid-column:1/-1;background:linear-gradient(90deg,#ff4fa3,#ffae1a);color:#2a1a00}
+.mode b{display:block;font-family:"Lilita One";font-weight:400;font-size:1.15rem}
+.mode span{font-size:.82rem;opacity:.85}
+table{width:100%;border-collapse:collapse}
+td{padding:6px 8px;border-bottom:1px solid rgba(255,255,255,.12)}
+tr.me{background:rgba(255,225,74,.22)}
+.tag{display:inline-block;padding:2px 10px;border-radius:99px;font-family:"Lilita One";font-size:.9rem;color:#111}
+.qbox h2{font-size:clamp(1.5rem,4.5vw,2.4rem);line-height:1.2;margin:8px 0 14px}
+.bar{height:12px;background:rgba(0,0,0,.5);border-radius:8px;overflow:hidden;margin-bottom:12px}
+.bar i{display:block;height:100%;background:var(--ok);transition:width .25s linear}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input,textarea,select{font:inherit;font-weight:800;color:#fff;background:rgba(0,0,0,.45);border:3px solid var(--sky);border-radius:8px;padding:12px;width:100%}
+input.big{font-size:1.4rem;flex:1;min-width:0}
+.shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.rev{text-align:center;padding:10px;animation:pop .35s}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.rev .d{font-size:2.2rem}
+.msg{min-height:1.4em;color:var(--yel);margin-top:8px}
+.bp{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.bp>div{text-align:center;padding:10px;border-radius:8px;background:rgba(0,0,0,.4);border:2px solid transparent}
+.bp .e{font-size:2.2rem}
+.bp .on{border-color:var(--yel)}
+.ach{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}.ach.no{opacity:.4}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--yel);color:#2a1a00;padding:10px 20px;border-radius:8px;font-family:"Lilita One";z-index:9}
+label{display:block;margin:10px 0 4px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.modes{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<div id="app"></div>
+<script>
+const Q=[];
+const T=[[.2,"Common",10,"#b0b8c4","⬜"],[.4,"Uncommon",25,"#4ade80","🟩"],[.6,"Rare",50,"#38b6ff","🟦"],[.8,"Epic",100,"#b266ff","🟪"],[.95,"Legendary",200,"#ffae1a","🟧"],[2,"Mythic",400,"#ff4fd8","💗"]];
+const RK=["Bronze","Silver","Gold","Platinum","Diamond","Elite","Champion","Unreal"];
+const AV=["🪂","🦙","🍌","🐟","🍅","🐱","💀","🤖","👑","🔥","🐉","🚀","⭐","🏆","👽"];
+const AC={drop:["First Drop","Finish a round"],myth:["Mythic Finder","Land a Mythic answer"],sweat:["Sweaty","Score 1000+ in a round"],streak:["On Fire","3-day daily streak"],squad:["Squad Up","Finish a Squad Battle"],mk:["Creator","Make a Creative question"],lv5:["OG","Reach level 5"],vr:["Victory Royale","Finish a Victory Royale match"]};
+const BOTS=[["xX_Sweat_Xx",2310],["Peely_Enjoyer",1980],["TomatoHead99",1720],["NoScopeNora",1440],["BushCamper",1100],["LlamaLord",860],["Default_Dan",520]];
+const GAS_URL=""; // paste your Apps Script web app URL (see Code.gs)
+const K="fortmillion_v1",$=s=>document.querySelector(s);
+let S={name:"Player",xp:0,coins:50,best:0,streak:0,last:"",daily:{},ach:{},eq:0,claimed:[0],custom:[],mute:0,rounds:0};
+try{Object.assign(S,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+S.pid=S.pid||Math.random().toString(36).slice(2,10);
+const BAD=["fuck","shit","bitch","cunt","dickhead","cocksuck","pussy","asshole","whore","slut","nigg","fagg","retard","rapist","nazi","hitler","porn","penis","vagina","nude","kys","killyourself"];
+const bad=n=>{const x=n.toLowerCase().replace(/[0@]/g,"o").replace(/[1!|]/g,"i").replace(/3/g,"e").replace(/4/g,"a").replace(/[5$]/g,"s").replace(/7/g,"t").replace(/[^a-z]/g,"");return BAD.some(w=>x.includes(w))||/https?:|www\.|@|\d{6,}/i.test(n)};
+const WILD=[2,"Wildcard",100,"#ffffff","🌟"];
+async function web(g){try{
+  if(GAS_URL){const j=await(await fetch(GAS_URL+"?check="+encodeURIComponent(g)+"&ctx="+encodeURIComponent(G.q.q))).json();return !!j.ok}
+  const h=/fortnite|epic/i.test(G.q.q)?"https://fortnite.fandom.com/api.php":"https://en.wikipedia.org/w/api.php";
+  const j=await(await fetch(h+"?action=opensearch&limit=3&format=json&origin=*&search="+encodeURIComponent(g))).json();
+  return j[1].some(t=>nm(t)==nm(g)||nm(t).startsWith(nm(g)))}catch(e){return false}}
+const ST={};let LB=null,RM={};
+const post=o=>{if(GAS_URL)try{fetch(GAS_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(o)})}catch(e){}};
+const stat=q=>{if(GAS_URL&&!(q in ST)){ST[q]=null;fetch(GAS_URL+"?q="+encodeURIComponent(q)).then(r=>r.json()).then(j=>ST[q]=j).catch(()=>delete ST[q])}};
+const loadLB=f=>{if(GAS_URL)fetch(GAS_URL+"?board=1").then(r=>r.json()).then(j=>{LB=j;f&&f()}).catch(()=>{})};
+const lv=()=>Math.floor(S.xp/250)+1,rank=()=>RK[Math.min(7,Math.floor((lv()-1)/3))];
+const day=o=>new Date(Date.now()-o*864e5).toLocaleDateString("sv");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,"");
+function lev(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]==b[j-1]?0:1));p=c}return p[b.length]}
+function match(a,s){const x=nm(s);if(!x)return -1;let b=-1,bd=9;a.forEach((t,i)=>{const y=nm(t),d=x==y?0:lev(x,y);if(d<bd){bd=d;b=i}});return bd<=(x.length>=9?2:x.length>=5?1:0)?b:-1}
+const tier=(i,n)=>T.find(t=>i/(n-1)<t[0]);
+function seeded(d,k){let h=0;for(const c of d)h=(h*31+c.charCodeAt(0))|0;const r=()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};const a=Q.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,k).map(i=>Q[i])}
+let ac;function beep(f,d=.12){if(S.mute)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.type="square";o.frequency.value=f;g.gain.value=.05;o.connect(g);g.connect(ac.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.stop(ac.currentTime+d)}catch(e){}}
+function toast(t){const e=document.createElement("div");e.className="toast";e.textContent=t;document.body.append(e);beep(880,.2);setTimeout(()=>e.remove(),2600)}
+function ach(k){if(!S.ach[k]){S.ach[k]=1;toast("🏅 Achievement: "+AC[k][0]);save()}}
+function gain(xp,coins){const o=lv();S.xp+=xp;S.coins+=coins;if(lv()>=5)ach("lv5");save();return lv()>o}
+for(let i=0;i<7;i++){const e=document.createElement("div");e.className="f";e.textContent=["🦙","🍌","🪂","🐟","🍅","💎","🎯"][i];e.style.left=i*15+"%";e.style.animationDelay=-i*2+"s";document.body.append(e)}
+
+function nav(on){return `<nav><div class="logo" onclick="lobby()">FORT<b>MILLION</b></div>${[["Lobby","lobby"],["Battle Pass","pass"],["Leaderboard","board"],["Achievements","achs"]].map(([n,f])=>`<button class="nb ${on==f?"on":""}" onclick="${f}()">${n}</button>`).join("")}<button class="nb" onclick="S.mute^=1;save();this.textContent=S.mute?'🔇':'🔊'">${S.mute?"🔇":"🔊"}</button></nav>`}
+const show=(on,h)=>{clearInterval(G.iv);clearInterval(RM.iv);clearInterval(RM.ti);RM.ui=0;$("#app").innerHTML=nav(on)+h;scrollTo(0,0)};
+const tag=t=>`<span class="tag" style="background:${t[3]}">${t[1]}</span>`;
+function lbRows(n){const r=(LB?LB.filter(x=>!bad(String(x[0]))).map(x=>[x[0],x[1],x[0]==S.name]):[...BOTS,[S.name+" (you)",S.best,1]]).sort((a,b)=>b[1]-a[1]);return r.slice(0,n).map((x,i)=>`<tr class="${x[2]?"me":""}"><td>#${i+1}</td><td>${esc(x[0])}</td><td style="text-align:right">${x[1]}</td></tr>`).join("")}
+let G={};
+function lobby(){loadLB(()=>{const e=$("#lbt");if(e)e.innerHTML=lbRows(5)});
+  const t=day(0),done=S.daily[t]!=null,p=S.xp%250;
+  show("lobby",`<div class="grid"><div>
+  <div class="card y"><div class="prof"><div class="av">${AV[S.eq]}</div><div style="flex:1"><h2 class="d" style="font-size:1.5rem;cursor:pointer" title="Change name" onclick="rename()">${esc(S.name)} ✎</h2><div>Level ${lv()} · ${rank()} · 🔥 ${S.streak}-day streak · 🪙 ${S.coins}</div><div class="xp"><i style="width:${p/2.5}%"></i></div><small>${p}/250 XP · Best round ${S.best}</small></div></div></div>
+  <button class="btn play" onclick="${done?"unlimited()":"daily()"}">${done?"PLAY MORE":"PLAY"}</button>
+  <div class="modes">
+   <button class="mode" onclick="daily()"><b>Daily Drop</b><span>7 questions, same for everyone today</span></button>
+   <button class="mode" onclick="unlimited()"><b>Unlimited</b><span>Endless random rounds</span></button>
+   <button class="mode" onclick="squad()"><b>Squad Battle</b><span>Pass the device, 2-4 players</span></button>
+   <button class="mode" onclick="creative()"><b>Creative</b><span>Make your own question</span></button>
+   <button class="mode" onclick="vault()"><b>Vault</b><span>Replay the last 14 drops</span></button>
+   <button class="mode" onclick="pass()"><b>Battle Pass</b><span>Level up, unlock skins</span></button>
+   <button class="mode vr" onclick="squad('vr')"><b>Victory Royale</b><span>Up to 8 players, lowest score is eliminated each round, last one standing wins</span></button>
+  </div></div><div>
+  <div class="card y"><h3>Daily Challenge</h3><p style="margin:6px 0 10px">${done?`Cleared today with <b>${S.daily[t]}</b> pts. New drop tomorrow.`:"Today's drop is live. Land rare answers to climb the ranks."}</p><button class="btn s" onclick="daily()">${done?"View result":"Drop in"}</button></div>
+  <div class="card" style="margin-top:14px"><h3>Leaderboard</h3><table id="lbt">${lbRows(5)}</table><button class="btn b s" style="margin-top:10px" onclick="board()">Full board</button></div></div></div>`)}
+function rename(){welcome()}
+function welcome(){show("",`<div class="card y" style="max-width:520px;margin:30px auto;text-align:center"><h2 class="d">Choose your username</h2><p style="margin:8px 0 14px">It shows on the leaderboard. Keep it clean.</p><input id="un" maxlength="14" value="${S.named?esc(S.name):""}" placeholder="Username (3-14 characters)" onkeydown="if(event.key=='Enter')setName()"><div class="msg" id="um"></div><button class="btn" onclick="setName()">Drop in</button></div>`);$("#un").focus()}
+function setName(){const n=$("#un").value.trim();if(n.length<3)return $("#um").textContent="Use 3 to 14 characters.";if(bad(n))return $("#um").textContent="That name isn't allowed. Pick another!";S.name=n;S.named=1;save();lobby()}
+function daily(){const t=day(0);if(S.daily[t]!=null)return alert("Daily Drop already cleared today: "+S.daily[t]+" pts. Try Unlimited!");go("Daily Drop "+t,seeded(t,7),[S.name],"daily")}
+function unlimited(){go("Unlimited",seeded(Math.random()+"",7),[S.name],"unl")}
+function vault(){show("",`<div class="card"><h2 class="d">The Vault</h2><p>Replay past Daily Drops. Streaks only count for today.</p><div class="modes">${[...Array(14).keys()].map(i=>{const d=day(i+1);return `<button class="mode" onclick="go('Vault ${d}',seeded('${d}',7),[S.name],'vault')"><b>${d}</b><span>${S.daily[d]!=null?"Cleared: "+S.daily[d]:"Not played"}</span></button>`}).join("")}</div></div>`)}
+function squad(m){show("",`<div class="card"><h2 class="d">${m?"Victory Royale":"Squad Battle"}</h2><p>${m?"Up to 8 players share one device. Everyone answers each question, and the lowest score is eliminated every round until one player is left.":"Same 7 questions, everyone takes turns on one device. Highest points wins."}</p><label>Players</label><select id="np" onchange="sq()">${(m?[3,4,5,6,7,8]:[2,3,4]).map(n=>`<option ${n==(m?8:2)?"selected":""}>${n}</option>`).join("")}</select><div id="pn"></div><button class="btn" style="margin-top:14px" onclick="goSq(${m?"'vr'":""})">Drop in</button>${m?`<button class="btn b" style="margin:14px 0 0 10px" onclick="onlineMenu()">Play online</button>`:""}</div>`);sq()}
+function sq(){$("#pn").innerHTML=[...Array(+$("#np").value).keys()].map(i=>`<label>Player ${i+1}</label><input class="pn" maxlength="14" value="${i?"Squadmate "+(i+1):esc(S.name)}">`).join("")}
+function goSq(m){const pl=[...document.querySelectorAll(".pn")].map(e=>(v=>!v||bad(v)?"Player":v)(e.value.trim()));go(m?"Victory Royale":"Squad Battle",seeded(Math.random()+"",m?pl.length-1:7),pl,m||"squad")}
+function creative(){show("",`<div class="grid"><div class="card"><h2 class="d">Creative</h2><label>Question</label><input id="cq" maxlength="80" placeholder="Name a Fortnite boss"><label>Valid answers, comma separated, most common first, rarest last (6+)</label><textarea id="ca" rows="6" placeholder="Brutus, Meowscles, Doctor Slone..."></textarea><div class="msg" id="cm"></div><button class="btn" onclick="mk()">Save question</button></div><div class="card"><h3>Your questions</h3>${S.custom.length?S.custom.map((c,i)=>`<div class="ach"><span style="flex:1">${esc(c.q)} <small>(${c.a.length})</small></span><button class="btn s" onclick="go('Creative',[S.custom[${i}]],[S.name],'cr')">Play</button><button class="btn b s" onclick="S.custom.splice(${i},1);save();creative()">✕</button></div>`).join(""):"<p>Nothing yet. Build one!</p>"}</div></div>`)}
+function mk(){const q=$("#cq").value.trim(),a=$("#ca").value.split(/[,\n]/).map(s=>s.trim()).filter(Boolean);if(q.length<5||a.length<6)return $("#cm").textContent="Add a question and at least 6 answers.";if(bad(q)||a.some(bad))return $("#cm").textContent="Keep it clean!";S.custom.push({q,a});save();ach("mk");creative()}
+function pass(){show("pass",`<div class="card y"><h2 class="d">Battle Pass</h2><p>Level ${lv()} · 🪙 ${S.coins}. Every 250 XP unlocks a tier. Claim skins with Storm Coins.</p></div><div class="bp" style="margin-top:14px">${AV.map((a,i)=>{const open=lv()>i,cl=S.claimed.includes(i),cost=i*5;return `<div class="${S.eq==i?"on":""}"><div class="e">${a}</div><div>Tier ${i+1}</div>${cl?`<button class="btn s" onclick="S.eq=${i};save();pass()">${S.eq==i?"Equipped":"Equip"}</button>`:open?`<button class="btn b s" onclick="claim(${i},${cost})">Claim 🪙${cost}</button>`:`<small>🔒 Level ${i+1}</small>`}</div>`}).join("")}</div>`)}
+function claim(i,c){if(S.coins<c)return toast("Not enough coins. Play more rounds!");S.coins-=c;S.claimed.push(i);S.eq=i;save();pass()}
+function board(){loadLB(()=>{const e=$("#bt");if(e)e.innerHTML=lbRows(10)});show("board",`<div class="card y"><h2 class="d">Leaderboard</h2><table id="bt">${lbRows(10)}</table><p style="margin-top:10px"><small>Top single-round scores${GAS_URL?" from all players":", vs bots until a server is connected"}.</small></p></div>`)}
+function achs(){show("achs",`<div class="card"><h2 class="d">Achievements</h2>${Object.entries(AC).map(([k,v])=>`<div class="ach ${S.ach[k]?"":"no"}"><span style="font-size:1.8rem">${S.ach[k]?"🏅":"🔒"}</span><div><b>${v[0]}</b><br><small>${v[1]}</small></div></div>`).join("")}<p style="margin-top:12px">Rounds played: ${S.rounds} · Best: ${S.best}</p></div>`)}
+
+function go(title,qs,pl,mode){G={title,qs,pl,mode,k:0,res:[],iv:0,s:0,round:0,elim:[],order:pl.map((_,i)=>i)};ask()}
+function ask(){
+  const vr=G.mode=="vr",np=G.pl.length;
+  if(vr?G.s>=G.order.length:G.k>=G.qs.length*np)return vr?vrEnd():fin();
+  const qi=vr?G.round:Math.floor(G.k/np),p=vr?G.order[G.s]:G.k%np,q=G.qs[qi];G.q=q;G.t=20;G.lock=0;G.cp=p;G.wild=0;G.chk=0;stat(q.q);
+  show("",`<div class="card y qbox"><div class="row" style="justify-content:space-between"><span>${esc(G.title)}${vr?" · "+G.order.length+" left":""}</span><span>Q${qi+1}/${G.qs.length}${np>1?" · "+esc(G.pl[p]):""}</span></div><h2>${esc(q.q)}</h2><div class="bar"><i id="tb" style="width:100%"></i></div><div class="row"><input class="big" id="in" autocomplete="off" placeholder="Type an answer... rarer is better" onkeydown="if(event.key=='Enter')sub()"><button class="btn" onclick="sub()">Submit</button></div><div class="msg" id="mg">${q.a.length} answers on the loot list. Typos are forgiven.</div><div id="rv"></div><button class="btn b s" id="sk" onclick="rec(-1)">Skip (0 pts)</button></div>`);
+  $("#in").focus();
+  G.iv=setInterval(()=>{G.t-=.25;$("#tb").style.width=G.t*5+"%";if(G.t<=5)$("#tb").style.background="var(--bad)";if(G.t<=0)rec(-1)},250)}
+function sub(){if(G.lock)return;const i=match(G.q.a,$("#in").value);if(i<0){beep(150,.2);$("#in").classList.remove("shake");void $("#in").offsetWidth;$("#in").classList.add("shake");const g=$("#in").value.trim();if(bad(g)){$("#mg").textContent="Keep it clean!";return}
+  post({t:"m",pid:S.pid,q:G.q.q,a:g.slice(0,40)});
+  if(g.length<4||G.chk||G.wild>=2){$("#mg").textContent="Not on the loot list. Try another!";return}
+  G.chk=1;G.wild++;$("#mg").textContent="Not on the list. Checking Google for it…";
+  web(g).then(ok=>{G.chk=0;if(G.lock)return;if(ok)rec(-2,g);else $("#mg").textContent="Not on the loot list. Try another!"});return}rec(i)}
+function rec(i,g){
+  if(G.lock)return;G.lock=1;clearInterval(G.iv);const n=G.q.a.length;
+  let r={p:G.cp,name:null,pts:0,t:null};
+  if(i>=0){let t=tier(i,n),sh=null;const st=ST[G.q.q];
+    if(st&&st.total>=20){sh=(st.c[G.q.a[i]]||0)/st.total;const ci=sh>=.15?0:sh>=.07?1:sh>=.03?2:sh>=.01?3:sh>0?4:5;t=T[Math.round((T.indexOf(t)+ci)/2)]}
+    r={p:r.p,name:G.q.a[i],pts:t[2],t,sh,pct:Math.round(i/(n-1)*100)};beep(300+T.indexOf(t)*120,.25);
+    post({t:"a",pid:S.pid,name:S.name,mode:G.mode,q:G.q.q,a:r.name,idx:i,tier:t[1],pts:t[2]})}else if(i==-2){r={p:r.p,name:g,pts:100,t:WILD,sh:null,pct:null};beep(700,.3);post({t:"w",pid:S.pid,q:G.q.q,a:g.slice(0,40)})}else beep(120,.3);
+  r.rd=G.round;G.res.push(r);
+  $("#rv").innerHTML=i!=-1?`<div class="rev"><div class="d" style="color:${r.t[3]}">${esc(r.name)}</div>${tag(r.t)} <b>+${r.pts}</b><div>${r.pct==null?"Not on the loot list, but Google says it counts":"Rarer than "+r.pct+"% of the loot list"}${r.sh!=null?" · "+(r.sh*100).toFixed(1)+"% of players typed this":""}${r.t[1]=="Mythic"?" 💗 ONE IN A MILLION":""}</div></div>`:`<div class="rev"><div class="d">Boxed in!</div>No answer, 0 pts.</div>`;
+  $("#sk").remove();$("#in").disabled=true;
+  setTimeout(()=>{G.k++;G.s++;ask()},1700)}
+const sc=p=>G.res.filter(r=>r.p==p).reduce((a,r)=>a+r.pts,0);
+function msgFor(s,n){const x=s/n;return x<180?"Boxed in. Take the L, then queue again.":x<300?"Landed Pleasant Park. Mid, but a W is a W.":x<600?"Sweaty. Real clutch drop.":x<900?"Cracked. Absolutely goated.":"VICTORY ROYALE! Skibidi levels of obscure."}
+function fin(){
+  clearInterval(G.iv);const np=G.pl.length,t=day(0);let up=false,extra="";
+  S.rounds++;ach("drop");
+  if(np==1){
+    const s=sc(0);if(s>S.best)S.best=s;if(G.mode=="daily"||G.mode=="unl")post({t:"r",pid:S.pid,name:S.name,mode:G.mode,score:s});if(s>=1000)ach("sweat");if(G.res.some(r=>r.t&&r.t[1]=="Mythic"))ach("myth");
+    if(G.mode=="daily"){S.daily[t]=s;if(S.last!=t){S.streak=S.last==day(1)?S.streak+1:1;S.last=t}if(S.streak>=3)ach("streak")}
+    if(G.mode=="vault"){const d=G.title.slice(6);S.daily[d]=Math.max(S.daily[d]||0,s)}
+    up=gain(Math.round(s/5),Math.floor(s/20));
+    extra=`<p>+${Math.round(s/5)} XP · +${Math.floor(s/20)} 🪙${up?` · <b>LEVEL UP! Level ${lv()}</b>`:""}</p>`;
+    const share=`FORTMILLION ${G.title}\nScore: ${s}\n${G.res.map(r=>r.t?r.t[4]:"⬛").join("")}`;
+    G.share=share;
+    show("",`<div class="card y" style="text-align:center"><h2 class="d" style="font-size:2.2rem">${msgFor(s,G.qs.length)}</h2><div class="d" style="font-size:3.4rem;color:var(--yel)">${s} pts</div>${extra}<p>${G.res.map(r=>r.t?r.t[4]:"⬛").join(" ")}</p></div>
+    <div class="card" style="margin-top:14px"><table>${G.res.map((r,i)=>`<tr><td>${esc(G.qs[i].q.replace("Name a Fortnite ",""))}</td><td>${r.name?esc(r.name):"—"}</td><td>${r.t?tag(r.t):""}</td><td style="text-align:right">${r.pts}</td></tr>`).join("")}</table></div>
+    <div class="row" style="margin-top:14px;justify-content:center"><button class="btn" onclick="share()">Share result</button>${G.mode=="daily"?"":`<button class="btn b" onclick="go(G.title,G.mode=='unl'?seeded(Math.random()+'',7):G.qs,G.pl,G.mode)">Replay</button>`}<button class="btn b" onclick="lobby()">Lobby</button></div>`)
+  }else{
+    ach("squad");const s=G.pl.map((n,i)=>[n,sc(i)]).sort((a,b)=>b[1]-a[1]);gain(Math.round(s[0][1]/10),Math.floor(s[0][1]/40));
+    G.share=`FORTMILLION Squad Battle\n${s.map((x,i)=>`${i+1}. ${x[0]} ${x[1]}`).join("\n")}`;
+    show("",`<div class="card y" style="text-align:center"><h2 class="d" style="font-size:2.4rem">👑 ${esc(s[0][0])} wins! GG</h2><table>${s.map((x,i)=>`<tr><td>#${i+1}</td><td>${esc(x[0])}</td><td style="text-align:right">${x[1]}</td></tr>`).join("")}</table></div><div class="row" style="margin-top:14px;justify-content:center"><button class="btn" onclick="share()">Share result</button><button class="btn b" onclick="go(G.title,seeded(Math.random()+'',7),G.pl,'squad')">Rematch</button><button class="btn b" onclick="lobby()">Lobby</button></div>`)}
+  save()}
+function vrEnd(){
+  const rs=G.order.map(p=>[p,G.res.filter(r=>r.p==p&&r.rd==G.round).reduce((a,r)=>a+r.pts,0)]).sort((a,b)=>b[1]-a[1]);
+  const m=rs[rs.length-1][1],lo=rs.filter(x=>x[1]==m),out=lo[Math.floor(Math.random()*lo.length)][0];
+  G.order=G.order.filter(p=>p!=out);G.elim.push(out);G.round++;G.s=0;
+  const tbl=`<table>${rs.map(x=>`<tr${x[0]==out?' style="color:var(--bad)"':""}><td>${esc(G.pl[x[0]])}</td><td style="text-align:right">${x[1]}${x[0]==out?" 💀":""}</td></tr>`).join("")}</table>`;
+  if(G.order.length>1)return show("",`<div class="card y" style="text-align:center"><h2 class="d" style="font-size:2rem">💀 ${esc(G.pl[out])} was eliminated</h2>${tbl}<p>${lo.length>1?"Tied for last, picked at random. ":""}${G.order.length} players left.</p><button class="btn" onclick="ask()">Next round</button></div>`);
+  const w=G.order[0],pl=[w,...[...G.elim].reverse()];S.rounds++;ach("drop");ach("vr");gain(150,15);save();
+  G.share="FORTMILLION Victory Royale\n"+pl.map((p,i)=>`${i+1}. ${G.pl[p]} ${sc(p)}`).join("\n");
+  show("",`<div class="card y" style="text-align:center"><h2 class="d" style="font-size:2.6rem">👑 ${esc(G.pl[w])} got the VICTORY ROYALE!</h2><h3 style="margin:10px 0">Final leaderboard</h3>${finTbl(pl.map(p=>[G.pl[p],sc(p)]))}</div><div class="row" style="margin-top:14px;justify-content:center"><button class="btn" onclick="share()">Share result</button><button class="btn b" onclick="squad('vr')">Rematch</button><button class="btn b" onclick="lobby()">Lobby</button></div>`)}
+function share(){const t=G.share+"\nPlay Fortmillion: "+location.href.split("#")[0];navigator.clipboard?navigator.clipboard.writeText(t).then(()=>toast("Copied to clipboard!"),()=>prompt("Copy:",t)):prompt("Copy:",t)}
+const finTbl=rows=>`<table>${rows.map((x,i)=>`<tr${x[2]?' style="background:rgba(255,225,74,.22)"':""}><td>#${i+1}${i?"":" 👑"}</td><td>${esc(x[0])}</td><td style="text-align:right">${x[1]} pts</td></tr>`).join("")}</table>`;
+const osh=h=>{$("#app").innerHTML=nav("")+h;scrollTo(0,0)};
+const rc=(op,x)=>fetch(GAS_URL+"?rm="+op+"&code="+RM.code+"&pid="+S.pid+"&name="+encodeURIComponent(S.name)+"&x="+encodeURIComponent(JSON.stringify(x||{}))).then(r=>r.json());
+function onlineMenu(){
+  if(!GAS_URL)return show("",`<div class="card y" style="max-width:520px;margin:30px auto;text-align:center"><h2 class="d">Online needs a server</h2><p style="margin:10px 0">Set GAS_URL in index.html to your Apps Script web app (see Code.gs) to let other players join.</p><button class="btn" onclick="squad('vr')">Back</button></div>`);
+  show("",`<div class="card y" style="max-width:520px;margin:30px auto;text-align:center"><h2 class="d">Online Victory Royale</h2><p style="margin:8px 0 14px">Up to 8 players, each on their own device.</p><button class="btn" onclick="host()">Host a room</button><label>Or join with a room code</label><input id="jc" maxlength="4" placeholder="CODE" style="text-align:center;text-transform:uppercase"><div class="msg" id="jm"></div><button class="btn b" onclick="joinRoom()">Join</button></div>`)}
+function enter(r){clearInterval(RM.iv);RM.iv=setInterval(()=>rc("get").then(onState).catch(()=>{}),1500);onState(r)}
+function host(){RM={code:[...Array(4)].map(()=>"ABCDEFGHJKLMNPQRSTUVWXYZ"[Math.random()*24|0]).join(""),seen:-1};
+  rc("create").then(r=>r.err?$("#jm").textContent="Couldn't create a room. Try again.":enter(r)).catch(()=>$("#jm").textContent="Couldn't reach the server.")}
+function joinRoom(){RM={code:$("#jc").value.toUpperCase().trim(),seen:-1};
+  rc("join").then(r=>r.err?$("#jm").textContent={nf:"Room not found.",started:"That match already started.",full:"Room is full (8).",name:"Pick a different username first."}[r.err]||"Couldn't join.":enter(r)).catch(()=>$("#jm").textContent="Couldn't reach the server.")}
+function roomLobby(r){
+  if(RM.ui!="lobby"){RM.ui="lobby";osh(`<div class="card y" style="max-width:560px;margin:20px auto;text-align:center"><h2 class="d">Room ${r.code}</h2><p>Share this code with your squad.</p><div id="rp"></div><div id="rb"></div></div>`)}
+  $("#rp").innerHTML=`<table>${r.players.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(p.name)}${p.id==r.host?" 👑":""}</td></tr>`).join("")}</table><p>${r.players.length}/8 joined</p>`;
+  const b=r.host==S.pid?`<button class="btn" ${r.players.length<2?"disabled":""} onclick="startRoom()">Start match</button>`:"<p>Waiting for the host to start…</p>";
+  if(RM.b!=b){RM.b=b;$("#rb").innerHTML=b}}
+function startRoom(){rc("set",{status:"play",n:R.players.length,round:0,elim:[],last:null}).then(onState)}
+const startOr=m=>{if(m)startQ();else{RM.ui="spec";osh(`<div class="card y" style="text-align:center"><h2 class="d">You're out. GG!</h2><p>Watching the rest of the match… <b id="wc"></b> answered</p></div>`)}};
+function onState(r){
+  if(!r||r.err)return;R=r;
+  if(r.status=="lobby")return roomLobby(r);
+  if(r.status=="done")return roomDone(r);
+  const alive=r.players.filter(p=>!r.elim.includes(p.id)),mine=alive.some(p=>p.id==S.pid);
+  if(r.round!=RM.seen){RM.seen=r.round;RM.t0=Date.now();RM.qs=seeded(r.code,r.n-1);RM.ui="intro";const l=r.last;
+    if(!l)return startOr(mine);
+    const nn=id=>esc((r.players.find(p=>p.id==id)||{}).name||"?");
+    osh(`<div class="card y" style="text-align:center"><h2 class="d">💀 ${nn(l.out)} was eliminated</h2><table>${l.sc.map(x=>`<tr><td>${nn(x[0])}</td><td style="text-align:right">${x[1]}</td></tr>`).join("")}</table><p>${alive.length} players left. Next question in a moment…</p></div>`);
+    return setTimeout(()=>RM.ui=="intro"&&startOr(mine),3500)}
+  hostCheck(r,alive);
+  const e=$("#wc");if(e)e.textContent=alive.filter(p=>(r.round+":"+p.id) in r.ans).length+"/"+alive.length}
+function hostCheck(r,alive){
+  if(r.host!=S.pid||RM.adv===r.round||RM.ui=="intro")return;
+  if(alive.filter(p=>(r.round+":"+p.id) in r.ans).length<alive.length&&Date.now()-RM.t0<32000)return;
+  RM.adv=r.round;
+  const sc2=alive.map(p=>[p.id,r.ans[r.round+":"+p.id]||0]),m=Math.min(...sc2.map(x=>x[1])),lo=sc2.filter(x=>x[1]==m),out=lo[Math.random()*lo.length|0][0];
+  rc("set",{elim:[...r.elim,out],round:r.round+1,last:{round:r.round,out,sc:sc2},status:alive.length-1<=1?"done":"play"}).catch(()=>{RM.adv=-9})}
+function startQ(){
+  const q=RM.qs[R.round],al=R.players.filter(p=>!R.elim.includes(p.id));RM.ui="q";RM.t=20;RM.lock=0;RM.q=q;
+  osh(`<div class="card y qbox"><div class="row" style="justify-content:space-between"><span>Victory Royale · ${RM.code}</span><span>Round ${R.round+1} · ${al.length} left</span></div><h2>${esc(q.q)}</h2><div class="bar"><i id="tb" style="width:100%"></i></div><div class="row"><input class="big" id="in" autocomplete="off" placeholder="Type an answer... rarer is better" onkeydown="if(event.key=='Enter')osub()"><button class="btn" onclick="osub()">Submit</button></div><div class="msg" id="mg">${q.a.length} answers on the loot list. Typos are forgiven.</div><div id="rv"></div><button class="btn b s" id="sk" onclick="olock(-1)">Skip (0 pts)</button></div>`);
+  $("#in").focus();RM.ti=setInterval(()=>{RM.t-=.25;$("#tb").style.width=RM.t*5+"%";if(RM.t<=0)olock(-1)},250)}
+function osub(){if(RM.lock)return;const i=match(RM.q.a,$("#in").value);if(i<0){beep(150,.2);$("#mg").textContent="Not on the loot list. Try another!";return}olock(i)}
+function olock(i){
+  if(RM.lock)return;RM.lock=1;clearInterval(RM.ti);const q=RM.q,t=i>=0?tier(i,q.a.length):null,pts=t?t[2]:0;beep(t?300+T.indexOf(t)*120:120,.25);
+  $("#rv").innerHTML=t?`<div class="rev"><div class="d" style="color:${t[3]}">${esc(q.a[i])}</div>${tag(t)} <b>+${pts}</b></div>`:`<div class="rev"><div class="d">Boxed in!</div>0 pts</div>`;
+  $("#sk").remove();$("#in").disabled=true;rc("ans",{round:R.round,pts}).catch(()=>{});
+  setTimeout(()=>{if(RM.ui!="q")return;RM.ui="wait";osh(`<div class="card y" style="text-align:center"><h2 class="d">Locked in!</h2><p>Waiting for the other players… <b id="wc"></b> answered</p></div>`)},1600)}
+function roomDone(r){
+  if(RM.ui=="done")return;clearInterval(RM.iv);clearInterval(RM.ti);RM.ui="done";
+  const alive=r.players.filter(p=>!r.elim.includes(p.id)),ord=[...alive,...[...r.elim].reverse().map(id=>r.players.find(p=>p.id==id))].filter(Boolean),
+  tot=id=>Object.entries(r.ans).filter(([k])=>k.split(":")[1]==id).reduce((a,[,v])=>a+v,0),
+  rows=ord.map(p=>[p.name,tot(p.id),p.id==S.pid]);
+  S.rounds++;ach("drop");ach("vr");gain(150,15);
+  G.share="FORTMILLION Victory Royale\n"+rows.map((x,i)=>`${i+1}. ${x[0]} ${x[1]}`).join("\n");
+  osh(`<div class="card y" style="text-align:center"><h2 class="d" style="font-size:2.2rem">👑 ${esc(rows[0][0])} got the VICTORY ROYALE!</h2><h3 style="margin:10px 0">Final leaderboard</h3>${finTbl(rows)}</div><div class="row" style="margin-top:14px;justify-content:center"><button class="btn" onclick="share()">Share result</button><button class="btn b" onclick="onlineMenu()">Play again</button><button class="btn b" onclick="lobby()">Lobby</button></div>`)}
+const parseQ=t=>t.split("\n").forEach(l=>{l=l.trim();if(!l||l[0]=="#"||!l.includes("|"))return;const[q,a]=l.split("|"),A=a.split(",").map(x=>x.trim()).filter(Boolean);if(q.trim()&&A.length>=6&&!bad(l))Q.push({q:q.trim(),a:A})});
+fetch("questions.txt",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(parseQ).then(()=>{if(Q.length<7)throw 0;S.named?lobby():welcome()}).catch(()=>{$("#app").innerHTML='<div class="card y" style="margin:40px auto;max-width:560px;text-align:center"><h2 class="d">questions.txt not found</h2><p style="margin:10px 0">Put questions.txt in the same folder as index.html and open the game from a web server (GitHub Pages or a local server), not by double-clicking the file.</p><button class="btn" onclick="location.reload()">Retry</button></div>'});
+</script></body></html>
