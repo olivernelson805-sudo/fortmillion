@@ -1,34 +1,68 @@
-# Fortmillion question bank. Format: Question | answer, answer, ... (most common first, rarest last, 6+ answers). Lines starting with # are ignored.
 Name a Fortnite skin | Jonesy, Peely, Fishstick, Raven, Drift, Renegade Raider, Skull Trooper, Black Knight, Midas, Omega, Galaxy, Ikonik, Catalyst, Meowscles, Tomatohead, Brite Bomber, Cuddle Team Leader, Lynx, Beef Boss, Dark Voyager, Ragnarok, Carbide, Calamity, Crackshot, Mancake, Funk Ops, Bunny Brawler, Dusk, Wildcat, Havoc, Leviathan, Agent Peely, Rippley, Cube Assassin, Zoey, Sparkle Specialist
-Name a Fortnite weapon | Pump Shotgun, Assault Rifle, SCAR, Tactical Shotgun, Sniper Rifle, Rocket Launcher, Pistol, SMG, Grenade Launcher, Minigun, Crossbow, Hunting Rifle, Revolver, Hand Cannon, Boom Bow, Drum Gun, Heavy Sniper, Burst Assault Rifle, Infantry Rifle, Combat Shotgun, Suppressed Pistol, Twin Mag SMG, Lever Action Shotgun, Compact SMG, Scoped AR, Striker AR, Ranger Shotgun, Pulse Rifle, Flint-Knock Pistol, Primal Shotgun, Kinetic Blade, Shockwave Launcher, Guided Missile
-Name a Fortnite location | Tilted Towers, Pleasant Park, Retail Row, Salty Springs, Loot Lake, Dusty Depot, Lazy Lake, Greasy Grove, Moisty Mire, Lonely Lodge, Snobby Shores, Shifty Shafts, Fatal Fields, Junk Junction, Anarchy Acres, Haunted Hills, Wailing Woods, Flush Factory, Tomato Town, Paradise Palms, Risky Reels, Lucky Landing, Sweaty Sands, Frosty Flights, Polar Peak, Happy Hamlet, Pressure Plant, Lazy Links, Dirty Docks, Believer Beach, Reckless Railways, Rocky Reels, Craggy Cliffs, Sunny Steps, Fort Crumpet, Slurpy Swamp, Misty Meadows, Catty Corner, Viking Village
-Name a Fortnite emote | Default Dance, Floss, Orange Justice, Take the L, Hype, Best Mates, Electro Shuffle, Boneless, Ride the Pony, Renegade, Fishin, Smooth Moves, Rambunctious, Billy Bounce, Infinite Dab, Scenario, Wiggle, Squat Kick, Get Griddy, Pull Up, Moonwalker, Tidy, Tut, Zany, Calculated, Capoeira, Breakin
-Name a Fortnite item | Shield Potion, Med Kit, Bandage, Chug Jug, Slurp Juice, Mini Shield, Chug Splash, Shield Keg, Launch Pad, Bouncer, Boogie Bomb, Impulse Grenade, Clinger, Grappler, Rift-To-Go, Hop Rock, Chiller Grenade, Flopper, Slurp Fish, Zero Point Fish, Fire Fly Jar, Port-a-Fort, Bush, Shockwave Grenade, Stink Bomb, Remote Explosives, Cozy Campfire, Coconut
-Name a Fortnite vehicle | Battle Bus, Shopping Cart, Quadcrasher, Baller, Driftboard, Choppa, Biplane, X-4 Stormwing, Motorboat, Whiplash, Ranger, Mudflap, Prevalent, Brute, Trail Thrasher, Nitro Drifter, UFO
-Name a Fortnite streamer or pro | Ninja, Tfue, Bugha, SypherPK, Myth, Nickmercs, Mongraal, Clix, Benjyfishy, Dakotaz, Daequan, Cloak, Mitr0, Aydan
-Name a Fortnite game mode | Battle Royale, Zero Build, Creative, Save the World, Team Rumble, Playground, Blitz, 50v50, Solid Gold, Sniper Shootout, Close Encounters, Floor Is Lava, Gun Game, Reload, Ballistic, LEGO Fortnite, Fortnite Festival, Rocket Racing, Ranked, Prop Hunt, High Explosives
-Name a Fortnite collab | Marvel, Star Wars, Batman, Spider-Man, Travis Scott, Dragon Ball, Naruto, John Wick, Master Chief, Marshmello, Ariana Grande, Geralt, Aloy, Lara Croft, Hatsune Miku, Eminem, Snoop Dogg, Ripley
-Name a Fortnite slang word | Noob, Sweaty, Default, Clutch, OG, GG, Victory Royale, Cracked, Goated, Boxed, One Pump, Tryhard, Camper, Hot Drop, Reboot, Bot, Rat, Sweat, W, L, Cooked, Edit, Piece Control, Skibidi, Tarping
-Name a Fortnite creature | Chicken, Llama, Wolf, Boar, Frog, Raptor, Shark, Crow, Stag, Fish
-Name an Epic Games game or product | Fortnite, Unreal Engine, Rocket League, Fall Guys, Gears of War, Unreal Tournament, Infinity Blade, Shadow Complex, Paragon, Jazz Jackrabbit
-Name a Fortnite building or fighting move | Box Fighting, 90s, Tunneling, Ramp Rush, Edit, Piece Control, Double Edit, Waterfall, Tarping, Cone Edit, Crank 90s, Turtling
-Name a Fortnite loot source | Chest, Ammo Box, Floor Loot, Supply Drop, Vending Machine, Loot Llama, Boss, Fishing Spot
-Name a Fortnite skin that is an animal | Cuddle Team Leader, Meowscles, Fishstick, Lynx, Beef Boss, Wildcat, Raptor
-Name something you say after a win | GG, W, Victory Royale, Easy, Let's go, Clutch, Goated, Ez, One more, Cracked
-Name a Minecraft mob | Zombie, Creeper, Skeleton, Spider, Enderman, Pig, Cow, Chicken, Sheep, Villager, Witch, Slime, Ghast, Blaze, Wolf, Cat, Horse, Bee, Axolotl, Phantom, Drowned, Piglin, Ravager, Warden, Allay, Sniffer, Silverfish, Endermite, Strider, Vindicator
-Name a Minecraft block or item | Dirt, Stone, Diamond Sword, Pickaxe, Cobblestone, Crafting Table, Furnace, Torch, Bed, TNT, Redstone, Obsidian, Netherite, Elytra, Ender Pearl, Beacon, Trident, Totem of Undying, Sculk Sensor, Echo Shard
-Name a Roblox game | Adopt Me, Brookhaven, Blox Fruits, Jailbreak, Tower of Hell, MeepCity, Murder Mystery 2, Arsenal, Bee Swarm Simulator, Royale High, Piggy, Doors, Pet Simulator X, Natural Disaster Survival, Work at a Pizza Place, Welcome to Bloxburg, Mad City, Phantom Forces, Break In, Dress to Impress
-Name a Pokemon | Pikachu, Charizard, Eevee, Bulbasaur, Squirtle, Charmander, Jigglypuff, Mewtwo, Snorlax, Gengar, Lucario, Greninja, Garchomp, Gardevoir, Magikarp, Psyduck, Ditto, Togepi, Umbreon, Dragonite, Blastoise, Mimikyu, Sableye, Wooper, Alcremie, Rowlet, Sprigatito, Wailord, Spheal, Probopass
-Name a Mario Kart item | Banana, Green Shell, Red Shell, Mushroom, Star, Lightning, Bob-omb, Blue Shell, Bullet Bill, Boomerang Flower, Fire Flower, Piranha Plant, Super Horn, Blooper, Golden Mushroom, Triple Banana
-Name a Mario character | Mario, Luigi, Peach, Bowser, Yoshi, Toad, Wario, Waluigi, Donkey Kong, Daisy, Rosalina, Toadette, Koopa Troopa, Boo, Shy Guy, Goomba, Birdo, Kamek, Diddy Kong, Pauline
-Name a Smash Bros fighter | Mario, Link, Pikachu, Kirby, Fox, Samus, Donkey Kong, Yoshi, Ness, Captain Falcon, Luigi, Sonic, Mega Man, Cloud, Pac-Man, Ryu, Ice Climbers, Pit, Villager, Piranha Plant, Banjo-Kazooie, Steve, Sora, Hero, Pyra, Min Min, Kazuya, Terry
-Name a planet or dwarf planet | Earth, Mars, Jupiter, Saturn, Venus, Mercury, Neptune, Uranus, Pluto, Ceres, Eris, Makemake, Haumea
-Name a dinosaur | T-Rex, Triceratops, Velociraptor, Stegosaurus, Brachiosaurus, Spinosaurus, Ankylosaurus, Diplodocus, Allosaurus, Parasaurolophus, Iguanodon, Carnotaurus, Dilophosaurus, Gallimimus, Pachycephalosaurus, Therizinosaurus, Utahraptor, Giganotosaurus, Argentinosaurus, Microraptor, Deinonychus
-Name a fruit | Apple, Banana, Orange, Grape, Strawberry, Mango, Pineapple, Watermelon, Peach, Pear, Cherry, Lemon, Kiwi, Blueberry, Coconut, Papaya, Pomegranate, Guava, Lychee, Dragonfruit, Persimmon, Rambutan, Durian, Starfruit, Soursop, Jackfruit, Mangosteen, Salak, Cherimoya, Ackee
-Name a shark | Great White, Hammerhead, Tiger Shark, Bull Shark, Whale Shark, Mako, Nurse Shark, Blacktip, Lemon Shark, Thresher, Basking Shark, Goblin Shark, Greenland Shark, Cookiecutter, Megamouth, Wobbegong, Angel Shark, Frilled Shark, Epaulette Shark, Zebra Shark
-Name a candy | M&Ms, Skittles, Snickers, Twix, Starburst, Reese's, Kit Kat, Sour Patch Kids, Hershey's, Milky Way, Haribo, Jolly Rancher, Nerds, Twizzlers, Airheads, Laffy Taffy, Warheads, Pixy Stix, Mike and Ike, Candy Corn, Swedish Fish, Dots, Junior Mints, Whoppers, Smarties, Necco Wafers, Bit-O-Honey, Zotz
-Name a country in Africa | Egypt, South Africa, Nigeria, Kenya, Morocco, Ethiopia, Ghana, Tanzania, Algeria, Uganda, Senegal, Zimbabwe, Zambia, Madagascar, Namibia, Botswana, Rwanda, Mali, Angola, Sudan, Libya, Tunisia, Cameroon, Mozambique, Malawi, Gabon, Lesotho, Eritrea, Djibouti, Burundi, Comoros, Eswatini, Seychelles
-Name an ocean animal | Dolphin, Shark, Whale, Octopus, Jellyfish, Seahorse, Turtle, Starfish, Crab, Stingray, Squid, Orca, Manatee, Clownfish, Lobster, Narwhal, Sea Otter, Anglerfish, Manta Ray, Nautilus, Sunfish, Vampire Squid, Blobfish, Sea Pig
-Name a video game console | PlayStation 5, Xbox Series X, Nintendo Switch, PlayStation 4, Xbox One, Wii, Nintendo 64, PlayStation 2, Game Boy, GameCube, Xbox 360, Sega Genesis, Atari 2600, Dreamcast, Nintendo DS, PS Vita, Steam Deck, Neo Geo, Virtual Boy, Sega Saturn, 3DO, Vectrex
-Name a Fortnite skin from a movie or comic franchise | Spider-Man, Batman, Darth Vader, Thanos, Iron Man, Deadpool, Wolverine, Joker, Harley Quinn, Master Chief, Groot, Ripley, John Wick, Neo, Rey
-Name a Fortnite landmark that is a vehicle or machine | Battle Bus, Rocket, UFO, Plane, Choppa, Train, Boat, Tank, Helicopter, Drill
+Name a Fortnite weapon | Pump Shotgun, Assault Rifle, SCAR, Tactical Shotgun, Sniper Rifle, Rocket Launcher, Pistol, SMG, Grenade Launcher, Minigun, Crossbow, Hunting Rifle, Revolver, Hand Cannon, Boom Bow, Drum Gun, Heavy Sniper, Burst Assault Rifle, Infantry Rifle, Combat Shotgun, Suppressed Pistol, Twin Mag SMG, Lever Action Shotgun, Compact SMG, Scoped AR, Striker AR, Ranger Shotgun, Pulse Rifle, Flint-Knock Pistol, Primal Shotgun, Kinetic Blade, Shockwave Launcher
+Name a Fortnite location | Tilted Towers, Pleasant Park, Retail Row, Salty Springs, Loot Lake, Dusty Depot, Lazy Lake, Greasy Grove, Moisty Mire, Lonely Lodge, Snobby Shores, Shifty Shafts, Fatal Fields, Junk Junction, Anarchy Acres, Haunted Hills, Wailing Woods, Flush Factory, Tomato Town, Paradise Palms, Risky Reels, Lucky Landing, Sweaty Sands, Frosty Flights, Polar Peak, Happy Hamlet, Lazy Links, Dirty Docks, Rocky Reels, Craggy Cliffs, Slurpy Swamp, Misty Meadows, Catty Corner
+Name a Fortnite emote | Default Dance, Floss, Orange Justice, Take the L, Hype, Best Mates, Electro Shuffle, Boneless, Ride the Pony, Renegade, Smooth Moves, Rambunctious, Billy Bounce, Infinite Dab, Scenario, Wiggle, Squat Kick, Get Griddy, Pull Up, Moonwalker, Tidy, Zany, Capoeira, Breakin, The Robot, Groove Jam
+Name a Fortnite healing item | Med Kit, Bandage, Shield Potion, Mini Shield, Chug Splash, Slurp Juice, Chug Jug, Shield Keg, Flopper, Slurp Fish, Jellyfish, Flowberry Fizz, Med-Mist, Pizza Party, Cabbage, Coconut, Corn, Apple, Shield Mushroom
+Name a Fortnite vehicle | Battle Bus, Shopping Cart, Quadcrasher, Baller, Driftboard, Choppa, X-4 Stormwing, Motorboat, Whiplash, Mudflap, Brute, Trail Thrasher, Nitro Drifter, UFO, Prevalent, Taxi, Octane, Dirt Bike
+Name a Fortnite streamer or pro | Ninja, Tfue, Bugha, SypherPK, Myth, Nickmercs, Mongraal, Clix, Benjyfishy, Dakotaz, Daequan, Cloakzy, Mitr0, Aydan, MrSavage, Peterbot, Pollo, Mero, Kami, Setty, Reet, Khanada
+Name a Fortnite game mode | Battle Royale, Zero Build, Creative, Save the World, Team Rumble, Playground, Blitz, 50v50, Solid Gold, Sniper Shootout, Close Encounters, Floor Is Lava, Gun Game, Reload, Ballistic, Ranked, Prop Hunt, High Explosives, One Shot, Team Brawl
+Name a Fortnite collaboration | Marvel, Star Wars, Batman, Spider-Man, Travis Scott, Dragon Ball, Naruto, John Wick, Master Chief, Marshmello, Ariana Grande, Geralt, Aloy, Lara Croft, Hatsune Miku, Eminem, Snoop Dogg, The Walking Dead, Stranger Things, Avatar
+Name a Fortnite slang word | Noob, Sweaty, Default, Clutch, OG, GG, Victory Royale, Cracked, Goated, Boxed, One Pump, Tryhard, Camper, Hot Drop, Reboot, Bot, Rat, Sweat, W, L, Cooked, Edit, Piece Control, Tarping
+Name a Fortnite creature | Chicken, Llama, Wolf, Boar, Frog, Raptor, Shark, Crow, Stag, Klombo, Loot Llama, Butter Cake
+Name an Epic Games product connected to Fortnite | Fortnite, Unreal Engine, Fortnite Creative, UEFN, LEGO Fortnite, Fortnite Festival, Rocket Racing, Save the World
+Name a Fortnite building or fighting move | Box Fighting, 90s, Tunneling, Ramp Rush, Edit, Piece Control, Double Edit, Waterfall, Tarping, Cone Edit, Crank 90s, Turtling, Side Jump, Mongraal Classic, Protected Edit
+Name a Fortnite loot source | Chest, Ammo Box, Floor Loot, Supply Drop, Vending Machine, Loot Llama, Boss, Fishing Spot, Rare Chest, Oathbound Chest, Holo Chest, Buried Treasure
+Name a Fortnite animal skin | Cuddle Team Leader, Meowscles, Fishstick, Lynx, Beef Boss, Wildcat, Raptor, Fennix, Tender Defender, Polar Patroller, Guff, Axo
+Name something you say after a Fortnite win | GG, W, Victory Royale, Easy, Let's go, Clutch, Goated, EZ, One more, Cracked, Get rekt, Too easy
+Name a Fortnite boss | Doctor Doom, Midas, Gunnar, The Ageless, Highcard, Oscar, Cerberus, Hades, Zeus, Ares, Megalo Don, The Machinist, Shogun X, Night Rose
+Name a Fortnite mobility item | Shockwave Grenade, Launch Pad, Grappler, Rift-To-Go, Bouncer, Crash Pad, Kinetic Blade, Shockwave Hammer, Wings of Icarus, Grapple Glove, Web Shooters, Nitro Fists, Flowberry
+Name a Fortnite material or currency | Wood, Stone, Metal, Gold Bars, V-Bucks, Brick, Bars, Slurp
+Name a Fortnite weapon rarity | Common, Uncommon, Rare, Epic, Legendary, Mythic, Exotic
+Name a Fortnite battle pass reward | Skin, Emote, Pickaxe, Glider, Back Bling, Wrap, Loading Screen, V-Bucks, Music Pack, Contrail, Banner Icon
+Name a Fortnite pickaxe | Star Wand, Driver, Reaper, Leviathan Axe, Merry Mint Axe, Harley Hitter, Crowbar, Ice Breaker, Studded Axe, Candy Axe, Default Pickaxe, Diamond Jack
+Name a Fortnite glider | Mako, Get Down!, Millennium Falcon, Victory Umbrella, Bombs Away!, Downshift, Webrella, Founder's Glider, One Shot, The Umbrella, Rickety Runner
+Name a Fortnite tournament | FNCS, Cash Cup, Solo Victory Cup, Duo Cash Cup, Trio Cash Cup, World Cup, DreamHack, Console Champions Cup, PlayStation Cup, Victory Cash Cup
+Name a Fortnite biome | Desert, Snow, Jungle, Grassland, Forest, Swamp, Volcanic, Wasteland, Tropical, Autumn
+Name a Fortnite weapon attachment | Red Eye Sight, Holo-13 Optic, Speed Mag, Drum Mag, Muzzle Brake, Laser, Suppressor, Angled Foregrip, P2X Optic, Thermal Scope
+Name a Fortnite collaboration character | Spider-Man, Batman, Darth Vader, Thanos, Iron Man, Deadpool, Wolverine, Joker, Harley Quinn, Master Chief, Groot, Ripley, John Wick, Neo, Rey, Kratos
+Name a Fortnite POI type | Named Location, Landmark, Boss Location, Vault, Gas Station, Fishing Spot, Outpost, Ruins, Train Station
+Name a Fortnite shotgun | Pump Shotgun, Tactical Shotgun, Combat Shotgun, Heavy Shotgun, Charge Shotgun, Lever Action Shotgun, Striker Pump Shotgun, Auto Shotgun, Ranger Shotgun, Maven Auto Shotgun, Havoc Pump Shotgun
+Name a Fortnite assault rifle | Assault Rifle, SCAR, Burst Assault Rifle, Heavy Assault Rifle, Infantry Rifle, Primal Rifle, Ranger Assault Rifle, Hammer Assault Rifle, Red-Eye Assault Rifle, MK-Seven Assault Rifle, Striker Burst Rifle
+Name a Fortnite sniper rifle | Bolt-Action Sniper Rifle, Heavy Sniper Rifle, Hunting Rifle, Automatic Sniper Rifle, Suppressed Sniper Rifle, Storm Scout Sniper Rifle, Dragon's Breath Sniper Rifle, Rail Gun, Reaper Sniper Rifle
+Name a Fortnite explosive weapon | Rocket Launcher, Grenade Launcher, Proximity Grenade Launcher, Quad Launcher, Guided Missile, Boom Bow, Dynamite, Remote Explosives, C4, Sticky Grenade Launcher
+Name a Fortnite fish | Flopper, Slurpfish, Shield Fish, Small Fry, Thermal Fish, Hop Flopper, Jellyfish, Vendetta Flopper, Midas Flopper, Zero Point Fish, Rift Fish
+Name a Fortnite trap or deployable | Launch Pad, Bouncer, Damage Trap, Cozy Campfire, Port-a-Fort, Port-a-Fortress, Armored Wall, Crash Pad, Shield Bubble, Bush
+Name a Fortnite vehicle feature | Boost, Drift, Handbrake, Fuel, Tires, Off-Road Tires, Cow Catcher, Chonkers Tires, Vehicle Radio
+Name a Fortnite Chapter | Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6
+Name a Fortnite season | Season 1, Season 2, Season 3, Season 4, Season 5, Season 6, Season 7, Season 8, Season 9, Season X
+Name a Fortnite live event | The End, The Device, The Devourer of Worlds, The Collision, Fracture, The Big Bang, Remix: The Finale, Zero Crisis Finale
+Name a Fortnite organization or team | FaZe Clan, Team Liquid, NRG, 100 Thieves, Sentinels, Guild Esports, G2 Esports, TSM, Dignitas, Team Falcons
+Name a Fortnite movement mechanic | Sprinting, Sliding, Mantling, Wall Climbing, Swimming, Diving, Gliding, Ziplining, Wall Kicking
+Name a Fortnite chest type | Common Chest, Rare Chest, Oathbound Chest, Holo Chest, Mythic Chest, Avengers Chest, Seven Supply Chest
+Name a Fortnite boss location | The Agency, The Authority, The Grotto, The Yacht, The Rig, The Shark, Doomstadt, Grand Glacier, Reckless Railways
+Name a Fortnite fish-catching location | Lake, River, Ocean, Pond, Fishing Hole, Slurp Water, Coastal Water
+Name a Fortnite type of ammunition | Light Bullets, Medium Bullets, Heavy Bullets, Shells, Rockets, Arrows
+Name a Fortnite type of grenade | Shockwave Grenade, Impulse Grenade, Stink Bomb, Smoke Grenade, Boogie Bomb, Clinger, Crash Pad Jr.
+Name a Fortnite vehicle from a collaboration | Batmobile, Octane, Ecto-1, Whiplash, Ferrari 296 GTB, Lamborghini Huracán, DeLorean
+Name a Fortnite music artist collaboration | Travis Scott, Marshmello, Ariana Grande, Eminem, The Weeknd, Metallica, Billie Eilish, Lady Gaga, Snoop Dogg, Bruno Mars
+Name a Fortnite Marvel character | Spider-Man, Iron Man, Thor, Hulk, Thanos, Deadpool, Wolverine, Doctor Doom, Black Widow, Captain America, Groot, Loki
+Name a Fortnite Star Wars character | Darth Vader, Luke Skywalker, Leia Organa, Han Solo, Chewbacca, Boba Fett, The Mandalorian, Ahsoka Tano, Anakin Skywalker, Rey, Kylo Ren
+Name a Fortnite DC character | Batman, Superman, Wonder Woman, The Joker, Harley Quinn, Catwoman, Green Arrow, The Flash, Black Adam, Beast Boy
+Name a Fortnite anime collaboration | Naruto, Sasuke, Sakura, Kakashi, Goku, Vegeta, Beerus, Bulma, Deku, All Might, Eren Yeager, Levi Ackerman
+Name a Fortnite competitive rank | Bronze, Silver, Gold, Platinum, Diamond, Elite, Champion, Unreal
+Name a Fortnite building piece | Wall, Floor, Stair, Ramp, Cone, Roof
+Name a Fortnite game resource | Wood, Brick, Metal, Gold Bars, Reboot Card, Key, Ammo, Mats
+Name a Fortnite victory umbrella | The Umbrella, Paper Parasol, Beach Umbrella, Snowflake, Webrella, Founder's Glider, Palm Leaf
+Name a Fortnite island activity | Fishing, Building, Fighting, Racing, Dancing, Exploring, Completing Quests, Opening Chests, Hiring NPCs
+Name a Fortnite NPC service | Buy Weapons, Buy Healing, Hire Bodyguard, Reveal Storm Circle, Upgrade Weapon, Open Rift, Sell Items
+Name a Fortnite quest type | Daily Quest, Weekly Quest, Story Quest, Milestone Quest, Kickstart Quest, Snapshot Quest, Ranked Quest, Event Quest
+Name a Fortnite cosmetic category | Outfit, Back Bling, Pickaxe, Glider, Emote, Wrap, Contrail, Loading Screen, Music Pack, Banner
+Name a Fortnite way to travel | Running, Sprinting, Sliding, Swimming, Driving, Gliding, Ziplines, Launch Pads, Rift-To-Go, Grappler
+Name a Fortnite reason to land at a POI | Loot, Chests, Weapons, Boss, Vault, Quests, Fishing, Reboot Van, Vehicles
+Name a Fortnite way to eliminate an opponent | Shotgun, Sniper Rifle, Assault Rifle, SMG, Explosives, Fall Damage, Storm, Pickaxe, Vehicle, Trap
+Name a Fortnite endgame strategy | Build a Box, Hold High Ground, Rotate Early, Use Shockwaves, Heal Up, Carry Mobility, Play Zone, Third Party
+Name a Fortnite sound or notification | Chest Opening, Victory Royale, Level Up, Elimination, Reboot, Storm Warning, Quest Complete, Crown Victory
+Name a Fortnite crown-related item or achievement | Victory Crown, Crowned Victory Royale, Crown Win, Crown Emote, Crowned Victory
+Name a Fortnite place to find loot | Chest, Floor Loot, Supply Drop, Vault, Loot Llama, Fishing Spot, Ammo Box, Rare Chest
+Name a Fortnite way to protect yourself | Build a Wall, Build a Box, Use Shield, Use Cover, Carry Med Kits, Use Bush, Use Shield Bubble
+Name a Fortnite type of player | Builder, Rusher, Camper, Sniper, Sweaty Player, Casual Player, Controller Player, Keyboard Player, Zero Build Player
